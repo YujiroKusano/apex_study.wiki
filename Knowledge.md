@@ -27,7 +27,6 @@ while (i < len) {
 	document.getElementById( "d" + idList[num]).checked = true;
 }
 
-
 // 参照のみ
 let idList = [""]; // チェックボックスに振られたIDの上一桁をとったもの
 document.getElementById("r000000000000000").checked = true;
