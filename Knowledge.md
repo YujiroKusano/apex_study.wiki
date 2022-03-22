@@ -23,8 +23,8 @@ document.getElementById("r000000000000000").click();
 document.getElementById("d000000000000000").checked = true;
 document.getElementById("d000000000000000").click();
 while (i < len) {
-	let num = i++;
-	document.getElementById( "d" + idList[num]).checked = true;
+	document.getElementById( "d" + idList[i]).checked = true;
+        i++;
 }
 
 // 参照のみ
@@ -36,9 +36,9 @@ document.getElementById("d000000000000000").click();
 let len = idList.length;
 let i = 0;
 while (i < len) {
-	let num = i++;
-	document.getElementById( "d" + idList[num]).checked = true;
-	document.getElementById( "r" + idList[num]).checked = true;
+	document.getElementById( "d" + idList[i]).checked = true;
+	document.getElementById( "r" + idList[i]).checked = true;
+        i++;
 }
 
 // 参照のみ・・・数式ver
@@ -48,7 +48,7 @@ let i = 0;
 document.getElementById("d000000000000000").checked = true;
 document.getElementById("d000000000000000").click();
 while (i < len) {
-	let num = i++;
-	document.getElementById( "d" + idList[num]).checked = true;
+	document.getElementById( "d" + idList[i]).checked = true;
+        i++;
 }
 ```
